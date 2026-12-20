@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080d1b">
+  <meta name="description" content="LENA AI — turn your ideas into websites, apps and software with AI.">
+  <title>LENA AI — Build what you imagine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="LENA AI home"><span class="brand-mark">✦</span><span>LENA<span class="brand-ai"> AI</span></span></a>
+    <nav class="nav-links"><a href="#features">Features</a><a href="#how">How it works</a></nav>
+    <a class="top-cta" href="#workspace">Start creating <span>↗</span></a>
+    <button class="menu-button" id="menuButton" aria-label="Open menu">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> YOUR AI CREATION STUDIO</div>
+      <h1>Ideas become<br><span class="gradient-text">something real.</span></h1>
+      <p class="hero-copy">Meet LENA — your creative AI partner for turning a simple idea into a website, app, game or software project.</p>
+      <div class="hero-actions"><a class="primary-button" href="#workspace">Create with LENA <span>✦</span></a><a class="text-button" href="#how">See how it works <span>↓</span></a></div>
+      <div class="hero-note"><span>✧</span> From first thought to first build.</div>
+    </section>
+
+    <section class="workspace section-wrap" id="workspace">
+      <div class="workspace-heading"><div><div class="section-kicker">THE WORKSPACE</div><h2>What are we building?</h2></div><span class="online"><i></i> LENA is ready</span></div>
+      <div class="builder-card">
+        <div class="builder-top"><div class="lena-avatar">✦</div><div><strong>Talk to LENA</strong><small>Describe your idea in your own words</small></div><span class="sparkle">✧</span></div>
+        <div class="prompt-area"><textarea id="promptInput" rows="4" placeholder="For example: Create a modern portfolio website for a photographer with a dark theme..."></textarea><div class="prompt-bottom"><span id="charCount">0 / 2000</span><button id="sendButton" class="send-button">Ask LENA <span>➜</span></button></div></div>
+        <div class="suggestions-label">TRY AN IDEA</div>
+        <div class="suggestions">
+          <button class="suggestion" data-prompt="Create a modern personal portfolio website with a dark theme and project gallery.">↗ Personal website</button>
+          <button class="suggestion" data-prompt="Help me plan a simple Android habit tracker app with reminders.">▣ Mobile app</button>
+          <button class="suggestion" data-prompt="Design a fun 2D space adventure game and explain how to build it.">◇ 2D game</button>
+          <button class="suggestion" data-prompt="Build a student task manager with a clean dashboard.">⌘ Student tool</button>
+        </div>
+      </div>
+      <div class="response-panel" id="responsePanel" aria-live="polite" hidden>
+        <div class="response-title"><span class="lena-avatar small">✦</span><strong>LENA's response</strong><button id="clearButton">Clear</button></div>
+        <div id="responseText" class="response-text"></div>
+      </div>
+      <p class="privacy-note">Your idea is sent to the LENA server to generate a response. Do not enter passwords or private information.</p>
+    </section>
+
+    <section class="features section-wrap" id="features">
+      <div class="section-kicker">ONE SPACE. MANY POSSIBILITIES.</div><h2>Make more than you imagined.</h2>
+      <p class="section-intro">Start with an idea. LENA helps you shape the plan and create the first version.</p>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-icon purple">⌘</div><h3>Website creation</h3><p>Plan pages, layouts and responsive website code from a description.</p><span>01 / WEB</span></article>
+        <article class="feature-card"><div class="feature-icon blue">▣</div><h3>App ideas</h3><p>Turn an app concept into features, screens and a development plan.</p><span>02 / APPS</span></article>
+        <article class="feature-card"><div class="feature-icon pink">◇</div><h3>Game concepts</h3><p>Explore game mechanics, levels, characters and starter code.</p><span>03 / GAMES</span></article>
+        <article class="feature-card"><div class="feature-icon green">⌘</div><h3>Code assistant</h3><p>Get help understanding, writing and improving your code.</p><span>04 / CODE</span></article>
+      </div>
+    </section>
+
+    <section class="how section-wrap" id="how"><div class="how-copy"><div class="section-kicker">SIMPLE BY DESIGN</div><h2>From idea<br>to next step.</h2><p>You don't need to know every technical detail before you begin. Tell LENA what you want to make, then build it one step at a time.</p></div><div class="steps"><div class="step"><span>01</span><div><h3>Describe</h3><p>Write what you want to create.</p></div></div><div class="step"><span>02</span><div><h3>Explore</h3><p>Get a plan, suggestions and code help.</p></div></div><div class="step"><span>03</span><div><h3>Build</h3><p>Use the output as your starting point and improve it.</p></div></div></div></section>
+    <section class="closing"><div class="closing-mark">✦</div><h2>Your next idea<br>starts with LENA.</h2><a class="primary-button" href="#workspace">Start creating <span>↗</span></a></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">✦</span><span>LENA<span class="brand-ai"> AI</span></span></a><span>Made for curious minds.</span><span>© <span id="year"></span> LENA AI</span></footer>
+  <script src="/app.js"></script>
+</body>
+</html>
